@@ -4,11 +4,20 @@ Guidance for AI assistants (Claude Code and others) working in this repository.
 
 ## Repository status
 
-**This repository is currently empty.** As of the last update to this file
-(2026-07-05) the `Personal` repository contained no source code, no commits on
-the default branch, and no build tooling. This document is therefore a
-scaffold: it records what is known today and marks the sections to fill in as
-the codebase takes shape.
+**This repository has no application code yet.** As of the last update to this
+file (2026-07-05) the `Personal` repository is a generic/mixed personal repo
+with baseline tooling in place but no source code or build steps. This document
+is a scaffold: it records what is known today and marks the sections to fill in
+as the codebase takes shape.
+
+Baseline files already present:
+
+- `README.md` — top-level overview.
+- `.gitignore` — ignores OS, editor, secret, and common build/dependency
+  artifacts across ecosystems.
+- `.editorconfig` — shared editor settings (UTF-8, LF, 2-space default;
+  4-space for Python/Go; tabs for Makefiles).
+- `.gitattributes` — normalizes line endings to LF; marks common binary types.
 
 > When real code lands, **replace the placeholder sections below with concrete
 > facts** — actual commands, directory layout, and conventions — and delete
